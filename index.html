@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <!-- <h1 id="heading">Welcome to DOM class</h1>  
+ 
+ <h2>Welcome to a place of innovation</h2>
+ <h2>it is where students are equipped with skills</h2>
+
+ <div class="container">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum optio, dolorum cum nostrum molestias, consequuntur facere incidunt ex perferendis aliquid doloribus, veniam ipsa eius vero natus voluptas! Harum, distinctio nulla!</p>
+ </div> -->
+
+
+   <!-- <h1>Students In Empower</h1>
+   <ul class="student-names">
+      <li>Abdihakim</li>
+      <li>Mohamed</li>
+      <li>Abdibasit</li>
+      <li>Amin</li>
+   </ul> -->
+ </div>
+ <!-- <ol id="list"></ol>
+  -->
+   <div id="container">
+   <h2>My best subjects</h2>
+   <ul id="subjects">
+   
+   <li>maths</li>
+   <li>english</li>
+   <li>kiswahili</li>
+   <li>physics</li>
+ </ul>
+ </div>
+ <a href="link to my github account" id="link">See My Github</a>
+
+ <img src="/script.js" alt="This is a link" class="link2"><br><br>
+
+
+ <button id="bgbutton"> change backgroundColor</button>
+
+
+ <script>
+
+  const click = getElementById("bgbutton")
+
+ click.addEventListener("click", event=>{
+  document.body.style.backgroundColor="green"
+    button.style.backgroundColor="red"
+
+  console.log(event)
+  
+ })
+
+
+  //  let container = document.querySelector("#container")
+//    let heading = document.querySelector("h1")
+//    heading.textContent="Dom stands for document object model"
+//    heading.style.backgroundColor="blue"
+//    let listItems = document.querySelectorAll("li")
+//    let allIds = document.querySelectorAll("#container")
+//    let container = document.querySelectorAll("li")
+//    container.forEach(li =>{
+//     li.style.color = "red"
+//     li.style.fontSize = "20px"
+//    }
+//   )
+
+  
+//   const list = document.querySelector("#list")
+//   let li= document.createElement("li")
+//   list.textContent= "mango"
+
+//   list.append()
+//   // console.log()
+
+//    console.log(list)
+
+   const subjectList = document.getElementById("subjects");
+
+   const secondChild = subjectList.children[1];
+   
+
+   subjectList.removeChild (secondChild);
+
+   console.log("english has been removed")
+
+   let oldSubject = subjectList.children[1]
+   let newSubject = document.createElement("li")
+
+   newSubject.innerText = "business"
+
+   subjectList.replaceChild(newSubject, oldSubject)
+
+   const link = document.getElementById("link")
+   link.href="link to whatsapp"
+   link.innerText= "link to whatsapp"
+   link.setAttribute("class","link2")
+   console.log("link")
+
+
+
+   
+
+
+
+
+
+
+
+
+
+   //  const myHeading=document.getElementById("heading")
+   //  myHeading.style.backgroundColor="powderblue"
+   //  console.log(myHeading)
+
+   //  const h2Content=document.getElementsByTagName("h2")
+   //  h2Content[0].innerText="empowerwithit"
+   //  h2Content[0].style.backgroundColor="green"
+   //  console.log(h2Content)
+
+   // const container = document.getElementsByClassName("container")
+   // console.log(container)
+ </script>
+</body>
+</html>

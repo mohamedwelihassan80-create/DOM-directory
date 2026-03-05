@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Elements in DOM</title>
+</head>
+
+<body>
+  <style>
+  #button{
+   color: black;
+   font-size: 30px;
+  }
+</style>
+
+  <div id="container">
+    <h2>My Favorite Fruits</h2>
+    <ul id="fruits">
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Mango</li>
+      <li>Orange</li>
+    </ul>
+  </div><br><br>
+
+
+  <button id="button">Change Color</button> <br>
+
+  <a href="link to my github account" id="link">See My Github</a>
+
+    <script>
+  let myButton = document.getElementById("button")
+
+
+ myButton.addEventListener("click", event=>{
+  myButton.style.backgroundColor="red"
+  document.body.style.backgroundColor="green"
+  console.log(event)
+  
+ })
+
+  myButton.addEventListener("click", setYellow => {
+    document.body.style.backgroundColor="yellow"
+    myButton.style.backgroundColor="blue"
+  })
+
+  myButton.addEventListener("mouseover",setRed =>{
+    document.body.style.backgroundColor="green"
+    myButton.style.backgroundColor="white"
+
+
+  })
+
+
+
+
+  function setGreen(e){
+    document.body.style.backgroundColor="green"
+    myButton.style.color="blue"
+    console.log(e)
+  }
+
+ function setRed(e){
+  document.body.style.backgroundColor="red"
+  myButton.style.color="black"
+ }
+        function setYellow(){
+    document.body.style.backgroundColor="yellow"
+    myButton.style.color="blue"
+    console.log()
+  }
+ 
+   
+    
+
+    // Select the parent element
+    // const fruitList = document.getElementById("fruits");
+
+    // let oldFruit = fruitList.children[1]
+    // let newFruit= document.createElement("li")
+    // newFruit.innerText="ndizi"
+
+    // fruitList.replaceChild(newFruit, oldFruit)
+
+    // const link = document.getElementById("link")
+    // link.href="link to wattsapp"
+    // link.innerText="link to wattsapp"
+    // link.setAttribute( "classs","link2")
+    // console.log(link)
+
+    // let image = document.getElementsByClassName("img")
+    // image.innerText="link to html file"
+    // image.setAttribute("id", "image-changed")
+    
+    // console.log(image)
+
+
+
+
+    // Select the child element to delete (e.g., Mango)
+    // const fruitToRemove = fruitList.children[2]; // Mango is index 2
+    // const  fruit2ToRemove = fruitList.children[3]
+
+    // Remove the element
+    // fruitList.removeChild(fruit2ToRemove);
+
+
+    // Or, delete the entire list
+    // fruitList.remove(); // Uncomment this to remove the whole list
+
+    // console.log("Mango has been removed!");
+    //DOM EVENTS 
+    // TYPES OF EVENTS 
+    //1. CLICK
+    // 2. MOUSEOVER
+  </script>
+
+</body>
+</html>
